@@ -1,0 +1,6 @@
+__pycache__/
+.env
+.mini/
+.venv/
+*.pyc
+smoke-test/.runs/

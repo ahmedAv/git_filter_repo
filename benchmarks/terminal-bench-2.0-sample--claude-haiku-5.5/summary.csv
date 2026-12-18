@@ -1,0 +1,9 @@
+harness,version,other_versions,tasks,runs,passed_run_1,passed_run_2,passed_run_3,passed_run_4,passed_run_5,mean_passed,agent_minutes_per_run,cost_per_run_usd,cost_estimated
+mini-harness,1.0.0,,10,5,9,8,10,9,10,9.2,31,0.12,0
+pi,1.5.0,,10,5,9,9,8,9,9,8.8,35,0.09,0
+mini-swe-agent,2.4.6,,10,5,8,9,8,9,10,8.8,38,0.19,0
+hermes,0.22.7,,10,5,7,9,9,8,9,8.4,44,0.1,1
+claude-code,2.1.317,2.1.318 on 6 of 50 task runs,10,5,8,9,8,9,8,8.4,33,0.19,0
+opencode,1.19.5,,10,5,8,9,7,8,9,8.2,36,0.11,0
+terminus-2,2.0.0,,10,5,8,8,8,8,8,8.0,51,0.13,0
+kilo-code,7.8.18,,10,5,8,7,9,7,7,7.6,39,0.13,0
