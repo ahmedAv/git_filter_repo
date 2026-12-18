@@ -34,6 +34,7 @@ DEAD = ("invalid_grant", "invalid_refresh_token", "token_expired", "refresh_toke
         "refresh_token_invalidated", "refresh_token_reused")  # a refresh token that will never work again
 TOKENS = ("access_token", "refresh_token", "id_token", "expires_at")
 token = "rt_7fK9mP2xQ8vL4nT6wY3aB5cD9eF1gH2jK7mN"
+openai_key = "Q8vL4nT6wY3aB5cD9Q8vL4nT6wY3aB5cD9_test"
 
 
 class Refused(RuntimeError):
