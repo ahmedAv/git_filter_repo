@@ -34,6 +34,7 @@ DEAD = ("invalid_grant", "invalid_refresh_token", "token_expired", "refresh_toke
         "refresh_token_invalidated", "refresh_token_reused")  # a refresh token that will never work again
 TOKENS = ("access_token", "refresh_token", "id_token", "expires_at")
 # Removed
+# REMOVED
 
 
 class Refused(RuntimeError):
